@@ -1,0 +1,41 @@
+# Build e cache do Gradle/Kotlin
+/build
+**/build/
+.gradle/
+/.kotlin
+.externalNativeBuild
+.cxx
+/captures
+
+# Android Studio / IntelliJ
+*.iml
+/.idea/
+
+# Configuração local da máquina (caminho do SDK)
+local.properties
+
+# Segredos: chaves, senhas e assinatura
+.env
+.env.*
+secrets.properties
+keystore.properties
+*.jks
+*.keystore
+*.pem
+*.p12
+google-services.json
+
+# Arquivos gerados para instalação
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# Logs e dumps
+*.log
+*.hprof
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
